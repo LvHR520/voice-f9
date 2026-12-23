@@ -1,5 +1,7 @@
 # voice-f9
 
+**English:** `voice-f9` is hold-to-talk dictation for Windows: hold `F9`, speak, release — the text lands at the cursor. Fully offline, CPU-only, no CUDA, no Python needed.
+
 > **按住 F9 说话，松开就上屏。完全离线，不上传你的声音。**
 
 Windows 全局语音输入工具。在任何输入框里——微信、Word、浏览器、VS Code、终端——按住 `F9` 说话，松开后文字直接落进光标处。不用切换窗口，不用点麦克风按钮。
